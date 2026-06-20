@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets / config
+.env
+
+# Regenerable working files (the star-schema CSVs, dashboard.json, and
+# raw_dataset/ ARE kept as deliverables; these intermediates are not).
+answer_key/data/job_market.db
+answer_key/data/postings_raw_*.csv
+answer_key/data/postings_clean.csv
+
+# Downloaded dataset archives
+*.zip
+
+# Power BI
+*.pbix.bak
+
+# OS
+Thumbs.db
+.DS_Store

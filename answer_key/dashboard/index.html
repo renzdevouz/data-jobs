@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jabee — Job Market &amp; Talent Intelligence</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">▰</span>
+      <div>
+        <h1>Job Market &amp; Talent Intelligence</h1>
+        <p class="subtitle">Data &amp; analytics roles — postings, skills, pay, and hiring funnel</p>
+      </div>
+    </div>
+    <div class="meta" id="meta">loading…</div>
+  </header>
+
+  <!-- Global slicers + active cross-filters -->
+  <div class="filterbar">
+    <div class="filters">
+      <label>Role <select id="f_role"></select></label>
+      <label>Work <select id="f_work"></select></label>
+      <label>From <select id="f_from"></select></label>
+      <label>To <select id="f_to"></select></label>
+      <label class="chk"><input type="checkbox" id="f_salaried" /> Salaried only</label>
+    </div>
+    <div class="chipsrow">
+      <span class="chips-label" id="chips_label" hidden>Filters:</span>
+      <div class="chips" id="chips"></div>
+      <button id="clearbtn" class="clearbtn" hidden>Clear all ✕</button>
+    </div>
+    <div class="hint2">Tip: click any bar to filter every chart (cross-filter / drilldown).</div>
+  </div>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-tab="overview">Overview</button>
+    <button class="tab" data-tab="skills">Skills demand</button>
+    <button class="tab" data-tab="salary">Salary</button>
+    <button class="tab" data-tab="funnel">Recruitment funnel</button>
+    <button class="tab" data-tab="fairness">Hiring fairness</button>
+  </nav>
+
+  <main>
+    <section class="panel active" id="overview">
+      <div class="kpis" id="kpis"></div>
+      <div class="grid">
+        <div class="card"><h3>Postings by role</h3><div class="chart-wrap"><canvas id="c_role"></canvas></div></div>
+        <div class="card"><h3>Work arrangement</h3><div class="chart-wrap"><canvas id="c_remote"></canvas></div></div>
+        <div class="card wide"><h3>Postings over time</h3><div class="chart-wrap"><canvas id="c_trend"></canvas></div></div>
+        <div class="card wide"><h3>Top hiring companies</h3><div class="chart-wrap"><canvas id="c_companies"></canvas></div></div>
+      </div>
+    </section>
+
+    <section class="panel" id="skills">
+      <div class="grid">
+        <div class="card wide"><h3>Most in-demand skills</h3><div class="chart-wrap tall"><canvas id="c_skills"></canvas></div></div>
+        <div class="card"><h3>Demand by skill category</h3><div class="chart-wrap"><canvas id="c_skillcat"></canvas></div></div>
+        <div class="card wide"><h3>Top skill combinations <span class="hint">(appearing together in one posting)</span></h3><div class="chart-wrap tall"><canvas id="c_cooc"></canvas></div></div>
+      </div>
+    </section>
+
+    <section class="panel" id="salary">
+      <div class="callout">
+        <strong>Modeled estimates.</strong> Free PH job sources rarely publish pay, so salaries
+        are <em>estimated</em> from each posting's role, seniority (title), in-demand skills, and
+        location (NCR premium), in annual ₱. Where a posting did disclose pay, that real figure is
+        used instead. These are indicative ranges, not scraped facts.
+      </div>
+      <div class="grid">
+        <div class="card wide"><h3>Median salary by role</h3><div class="chart-wrap"><canvas id="c_salrole"></canvas></div></div>
+        <div class="card wide"><h3>Which skills command the highest pay? <span class="hint">(median salary of postings requiring the skill)</span></h3><div class="chart-wrap tall"><canvas id="c_salskill"></canvas></div></div>
+      </div>
+    </section>
+
+    <section class="panel" id="funnel">
+      <div class="callout">
+        <strong>Synthetic data.</strong> The recruitment funnel is fabricated and clearly labeled —
+        applicant-level hiring data is private. It is keyed to the real postings and responds to the
+        filters above (role, work, date). Hiring depends only on merit signals.
+      </div>
+      <div class="kpis" id="funnel_kpis"></div>
+      <div class="grid">
+        <div class="card wide"><h3>Hiring funnel — applicants reaching each stage</h3><div class="chart-wrap"><canvas id="c_funnel"></canvas></div></div>
+      </div>
+    </section>
+
+    <section class="panel" id="fairness">
+      <div class="callout">
+        <strong>Fairness by design.</strong> Outcomes depend only on merit (skills match + interview
+        score); demographics are independent of the decision, so near-equal hire rates are the
+        intended result. Re-slice with the filters above.
+      </div>
+      <div class="grid">
+        <div class="card"><h3>Hire rate by gender</h3><div class="chart-wrap"><canvas id="c_fair_gender"></canvas></div></div>
+        <div class="card"><h3>Hire rate by age band</h3><div class="chart-wrap"><canvas id="c_fair_age"></canvas></div></div>
+        <div class="card"><h3>Hire rate by education</h3><div class="chart-wrap"><canvas id="c_fair_edu"></canvas></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Jabee · end-to-end analytics pipeline (Python ETL → star schema → web dashboard)</span>
+    <span id="foot_source"></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

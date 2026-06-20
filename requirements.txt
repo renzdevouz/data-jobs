@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+faker>=25.0
+python-dotenv>=1.0
+# Live job-postings scraping (--source jobspy). Install with --no-deps if it
+# tries to pin an older numpy/pandas: pip install --no-deps python-jobspy
+python-jobspy>=1.1.80

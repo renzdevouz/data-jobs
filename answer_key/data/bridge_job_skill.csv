@@ -1,0 +1,449 @@
+job_id,skill_id,skill_name
+1,13,Power BI
+1,21,Tableau
+1,3,DAX
+1,14,Power Query
+1,4,Data Modeling
+2,17,SQL
+2,13,Power BI
+2,21,Tableau
+2,3,DAX
+2,14,Power Query
+2,4,Data Modeling
+3,16,Python
+3,17,SQL
+3,12,Pandas
+3,20,Statistics
+4,16,Python
+4,10,Machine Learning
+4,11,NLP
+4,8,Generative AI
+4,22,TensorFlow
+4,15,PyTorch
+5,16,Python
+5,17,SQL
+5,13,Power BI
+5,21,Tableau
+5,7,Excel
+5,20,Statistics
+6,16,Python
+6,5,Deep Learning
+6,12,Pandas
+6,20,Statistics
+7,16,Python
+7,17,SQL
+7,2,Azure
+7,19,Spark
+7,18,Snowflake
+7,6,ETL
+8,16,Python
+8,10,Machine Learning
+8,8,Generative AI
+8,22,TensorFlow
+9,16,Python
+9,17,SQL
+9,13,Power BI
+9,21,Tableau
+9,7,Excel
+10,16,Python
+10,10,Machine Learning
+10,11,NLP
+10,22,TensorFlow
+10,15,PyTorch
+11,17,SQL
+11,21,Tableau
+11,3,DAX
+11,4,Data Modeling
+12,16,Python
+12,17,SQL
+12,21,Tableau
+12,7,Excel
+12,20,Statistics
+13,16,Python
+13,17,SQL
+13,13,Power BI
+13,7,Excel
+13,20,Statistics
+14,17,SQL
+14,2,Azure
+14,19,Spark
+14,1,Airflow
+14,18,Snowflake
+15,17,SQL
+15,2,Azure
+15,18,Snowflake
+16,16,Python
+16,17,SQL
+16,13,Power BI
+16,20,Statistics
+17,16,Python
+17,10,Machine Learning
+17,22,TensorFlow
+17,15,PyTorch
+18,16,Python
+18,13,Power BI
+18,21,Tableau
+19,16,Python
+19,17,SQL
+19,23,dbt
+19,18,Snowflake
+19,9,Git
+19,4,Data Modeling
+20,17,SQL
+20,13,Power BI
+20,21,Tableau
+20,3,DAX
+20,4,Data Modeling
+21,17,SQL
+21,13,Power BI
+21,21,Tableau
+21,14,Power Query
+21,4,Data Modeling
+22,17,SQL
+22,10,Machine Learning
+22,5,Deep Learning
+22,12,Pandas
+22,20,Statistics
+23,16,Python
+23,10,Machine Learning
+23,5,Deep Learning
+23,12,Pandas
+23,20,Statistics
+24,16,Python
+24,19,Spark
+24,1,Airflow
+24,18,Snowflake
+24,6,ETL
+25,16,Python
+25,13,Power BI
+25,21,Tableau
+25,20,Statistics
+26,16,Python
+26,17,SQL
+26,5,Deep Learning
+27,16,Python
+27,21,Tableau
+27,20,Statistics
+28,16,Python
+28,17,SQL
+28,23,dbt
+29,17,SQL
+29,2,Azure
+29,18,Snowflake
+30,16,Python
+30,17,SQL
+30,13,Power BI
+30,7,Excel
+31,16,Python
+31,17,SQL
+31,1,Airflow
+31,18,Snowflake
+31,6,ETL
+32,16,Python
+32,10,Machine Learning
+32,11,NLP
+32,8,Generative AI
+32,22,TensorFlow
+32,15,PyTorch
+33,16,Python
+33,17,SQL
+33,10,Machine Learning
+33,5,Deep Learning
+33,12,Pandas
+34,16,Python
+34,17,SQL
+34,19,Spark
+34,1,Airflow
+34,18,Snowflake
+34,6,ETL
+35,17,SQL
+35,21,Tableau
+35,7,Excel
+35,20,Statistics
+36,16,Python
+36,17,SQL
+36,23,dbt
+36,18,Snowflake
+36,9,Git
+36,4,Data Modeling
+37,10,Machine Learning
+37,11,NLP
+37,8,Generative AI
+37,22,TensorFlow
+37,15,PyTorch
+38,16,Python
+38,17,SQL
+38,21,Tableau
+38,20,Statistics
+39,17,SQL
+39,23,dbt
+39,9,Git
+40,16,Python
+40,10,Machine Learning
+40,11,NLP
+40,8,Generative AI
+40,22,TensorFlow
+40,15,PyTorch
+41,17,SQL
+41,13,Power BI
+41,21,Tableau
+41,3,DAX
+41,14,Power Query
+41,4,Data Modeling
+42,16,Python
+42,17,SQL
+42,10,Machine Learning
+42,5,Deep Learning
+42,12,Pandas
+43,16,Python
+43,17,SQL
+43,2,Azure
+44,16,Python
+44,17,SQL
+44,21,Tableau
+44,7,Excel
+44,20,Statistics
+45,16,Python
+45,10,Machine Learning
+45,5,Deep Learning
+46,23,dbt
+46,9,Git
+46,4,Data Modeling
+47,10,Machine Learning
+47,11,NLP
+47,22,TensorFlow
+48,13,Power BI
+48,7,Excel
+48,20,Statistics
+49,17,SQL
+49,13,Power BI
+49,21,Tableau
+49,3,DAX
+50,16,Python
+50,17,SQL
+50,13,Power BI
+50,21,Tableau
+50,20,Statistics
+51,17,SQL
+51,23,dbt
+51,18,Snowflake
+51,9,Git
+52,16,Python
+52,17,SQL
+52,10,Machine Learning
+52,5,Deep Learning
+52,20,Statistics
+53,16,Python
+53,10,Machine Learning
+53,11,NLP
+53,8,Generative AI
+53,22,TensorFlow
+53,15,PyTorch
+54,16,Python
+54,17,SQL
+54,13,Power BI
+54,21,Tableau
+54,7,Excel
+54,20,Statistics
+55,13,Power BI
+55,3,DAX
+55,14,Power Query
+55,4,Data Modeling
+56,16,Python
+56,23,dbt
+56,18,Snowflake
+57,16,Python
+57,10,Machine Learning
+57,5,Deep Learning
+57,20,Statistics
+58,13,Power BI
+58,21,Tableau
+58,7,Excel
+59,17,SQL
+59,2,Azure
+59,19,Spark
+59,1,Airflow
+59,18,Snowflake
+60,21,Tableau
+60,3,DAX
+60,4,Data Modeling
+61,13,Power BI
+61,21,Tableau
+61,3,DAX
+61,14,Power Query
+61,4,Data Modeling
+62,16,Python
+62,21,Tableau
+62,7,Excel
+63,17,SQL
+63,23,dbt
+63,9,Git
+64,17,SQL
+64,18,Snowflake
+64,4,Data Modeling
+65,16,Python
+65,17,SQL
+65,19,Spark
+65,1,Airflow
+65,6,ETL
+66,17,SQL
+66,13,Power BI
+66,21,Tableau
+66,3,DAX
+66,14,Power Query
+66,4,Data Modeling
+67,16,Python
+67,17,SQL
+67,18,Snowflake
+67,9,Git
+67,4,Data Modeling
+68,16,Python
+68,10,Machine Learning
+68,11,NLP
+68,8,Generative AI
+68,22,TensorFlow
+68,15,PyTorch
+69,16,Python
+69,13,Power BI
+69,21,Tableau
+70,16,Python
+70,17,SQL
+70,7,Excel
+70,20,Statistics
+71,16,Python
+71,17,SQL
+71,2,Azure
+71,1,Airflow
+71,6,ETL
+72,17,SQL
+72,2,Azure
+72,19,Spark
+72,18,Snowflake
+72,6,ETL
+73,16,Python
+73,19,Spark
+73,6,ETL
+74,17,SQL
+74,2,Azure
+74,19,Spark
+74,1,Airflow
+74,18,Snowflake
+74,6,ETL
+75,16,Python
+75,17,SQL
+75,2,Azure
+75,19,Spark
+75,1,Airflow
+75,18,Snowflake
+75,6,ETL
+76,2,Azure
+76,18,Snowflake
+76,6,ETL
+77,16,Python
+77,17,SQL
+77,21,Tableau
+77,20,Statistics
+78,16,Python
+78,17,SQL
+78,7,Excel
+78,20,Statistics
+79,16,Python
+79,10,Machine Learning
+79,20,Statistics
+80,17,SQL
+80,23,dbt
+80,9,Git
+80,4,Data Modeling
+81,16,Python
+81,17,SQL
+81,10,Machine Learning
+81,5,Deep Learning
+81,12,Pandas
+81,20,Statistics
+82,13,Power BI
+82,3,DAX
+82,14,Power Query
+82,4,Data Modeling
+83,17,SQL
+83,2,Azure
+83,18,Snowflake
+84,16,Python
+84,17,SQL
+84,13,Power BI
+84,21,Tableau
+84,7,Excel
+84,20,Statistics
+85,21,Tableau
+85,3,DAX
+85,4,Data Modeling
+86,16,Python
+86,10,Machine Learning
+86,11,NLP
+86,8,Generative AI
+86,15,PyTorch
+87,16,Python
+87,17,SQL
+87,10,Machine Learning
+87,5,Deep Learning
+87,12,Pandas
+87,20,Statistics
+88,17,SQL
+88,13,Power BI
+88,21,Tableau
+88,3,DAX
+88,14,Power Query
+88,4,Data Modeling
+89,16,Python
+89,7,Excel
+89,20,Statistics
+90,13,Power BI
+90,21,Tableau
+90,3,DAX
+90,14,Power Query
+91,16,Python
+91,10,Machine Learning
+91,11,NLP
+91,8,Generative AI
+91,22,TensorFlow
+91,15,PyTorch
+92,17,SQL
+92,13,Power BI
+92,21,Tableau
+93,16,Python
+93,17,SQL
+93,13,Power BI
+93,7,Excel
+93,20,Statistics
+94,16,Python
+94,17,SQL
+94,2,Azure
+94,19,Spark
+94,1,Airflow
+94,18,Snowflake
+95,16,Python
+95,10,Machine Learning
+95,8,Generative AI
+95,22,TensorFlow
+95,15,PyTorch
+96,17,SQL
+96,3,DAX
+96,14,Power Query
+96,4,Data Modeling
+97,17,SQL
+97,23,dbt
+97,18,Snowflake
+97,9,Git
+98,17,SQL
+98,21,Tableau
+98,3,DAX
+98,14,Power Query
+98,4,Data Modeling
+99,16,Python
+99,2,Azure
+99,19,Spark
+99,1,Airflow
+99,18,Snowflake
+99,6,ETL
+100,17,SQL
+100,21,Tableau
+100,3,DAX

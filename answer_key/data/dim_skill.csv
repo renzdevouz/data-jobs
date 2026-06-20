@@ -1,0 +1,24 @@
+skill_id,skill_name,skill_category
+1,Airflow,Data Engineering
+2,Azure,Cloud
+3,DAX,BI & Visualization
+4,Data Modeling,Analytics
+5,Deep Learning,AI & ML
+6,ETL,Data Engineering
+7,Excel,BI & Visualization
+8,Generative AI,AI & ML
+9,Git,Tooling
+10,Machine Learning,AI & ML
+11,NLP,AI & ML
+12,Pandas,Programming
+13,Power BI,BI & Visualization
+14,Power Query,BI & Visualization
+15,PyTorch,AI & ML
+16,Python,Programming
+17,SQL,Programming
+18,Snowflake,Data Engineering
+19,Spark,Data Engineering
+20,Statistics,Analytics
+21,Tableau,BI & Visualization
+22,TensorFlow,AI & ML
+23,dbt,Data Engineering
