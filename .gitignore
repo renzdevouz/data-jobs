@@ -8,9 +8,8 @@ env/
 # Secrets / config
 .env
 
-# Regenerable working files (the star-schema CSVs, dashboard.json, and
-# raw_dataset/ ARE kept as deliverables; these intermediates are not).
-answer_key/data/job_market.db
+# Regenerable working files (the star-schema CSVs, job_market.db, dashboard.json,
+# and raw_dataset/ ARE kept as deliverables; these intermediates are not).
 answer_key/data/postings_raw_*.csv
 answer_key/data/postings_clean.csv
 

@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/answer_key/dashboard/index.html" },
+    { "source": "/(.*)", "destination": "/answer_key/dashboard/$1" }
+  ]
+}
